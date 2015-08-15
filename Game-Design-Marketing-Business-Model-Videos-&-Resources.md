@@ -1,7 +1,5 @@
 # This will be organized by the issues they were found in, and what they relate too.
-# I will also leave ratings on how important/helpful/awesome the video is
-
-# Before I go any further, A LOT of good information on all of these topics can be found on the Youtube Channel [Extra Credits](https://www.youtube.com/user/ExtraCreditz)
+I will also leave ratings on how important/helpful/awesome the video is. Before I go any further, A LOT of good information on all of these topics can be found on the Youtube Channel [Extra Credits](https://www.youtube.com/user/ExtraCreditz)
 
 ## Game Design
 
