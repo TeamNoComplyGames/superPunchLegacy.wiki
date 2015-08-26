@@ -19,6 +19,10 @@ I will also leave ratings on how important/helpful/awesome the video is. Before 
 
 [Fail Faster (7.5/10)](https://www.youtube.com/watch?v=rDjrOaoHz9s&list=PLhyKYa0YJ_5BkTruCmaBBZ8z6cP9KzPiX)
 
+## Other Tidbits 
+
+[Tweets about game design 5/10](http://www.gamasutra.com/view/news/252224/Developers_take_to_Twitter_to_share_pithy_game_design_tips.php)
+
 
 ## Marketing
 
