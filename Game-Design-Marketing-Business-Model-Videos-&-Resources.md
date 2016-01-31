@@ -21,6 +21,9 @@ I will also leave ratings on how important/helpful/awesome the video is. Before 
 
 ## Other Tidbits 
 
+[Extra Credits Youtube Channel 9/10]
+(https://www.youtube.com/channel/UCCODtTcd5M1JavPCOr_Uydg)
+
 [Tweets about game design 5/10](http://www.gamasutra.com/view/news/252224/Developers_take_to_Twitter_to_share_pithy_game_design_tips.php)
 
 
